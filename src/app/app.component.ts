@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
+  standalone: false,                 // we use NgModule
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.css']
 })
