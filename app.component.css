@@ -1,0 +1,16 @@
+.sheet {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+}
+.inputs label {
+  display: block;
+  margin: 0.5rem 0;
+}
+.inputs input {
+  margin-left: 0.5rem;
+  width: 120px;
+}
+.results div {
+  margin: 0.25rem 0;
+}
