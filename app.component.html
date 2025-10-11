@@ -1,0 +1,54 @@
+<div class="sheet">
+  <h2>Mixed Listings Calculator</h2>
+
+  <section class="inputs">
+    <label>
+      List Price
+      <input type="number" [(ngModel)]="listPrice" />
+    </label>
+
+    <label>
+      Offer Price
+      <input type="number" [(ngModel)]="offerPrice" />
+    </label>
+
+    <label>
+      Down Payment at 25 % (override)
+      <input type="number" [(ngModel)]="down25Pct" />
+    </label>
+
+    <label>
+      Financing
+      <input type="number" [(ngModel)]="financing" />
+    </label>
+
+    <label>
+      Extra Down Payment
+      <input type="number" [(ngModel)]="extraDown" />
+    </label>
+
+    <label>
+      Interest Rate (monthly)
+      <input type="number" step="0.0001" [(ngModel)]="interestRate" />
+    </label>
+
+    <label>
+      Months
+      <input type="number" [(ngModel)]="months" />
+    </label>
+
+    <label>
+      Extra Payments
+      <input type="number" [(ngModel)]="extraPayments" />
+    </label>
+  </section>
+
+  <section class="results">
+    <div>Total Down Payment: <strong>{{ totalDownPayment | number:'1.0-2' }}</strong></div>
+    <div>Monthly Mort: <strong>{{ monthlyMort | number:'1.0-2' }}</strong></div>
+    <div>Principal: <strong>{{ principal | number:'1.0-2' }}</strong></div>
+    <div>Interest: <strong>{{ interest | number:'1.0-2' }}</strong></div>
+    <div>Cost of Loan: <strong>{{ costOfLoan | number:'1.0-2' }}</strong></div>
+    <div>Total Monthly Payments: <strong>{{ totalMonthlyPayments | number:'1.0-2' }}</strong></div>
+  </section>
+</div>
